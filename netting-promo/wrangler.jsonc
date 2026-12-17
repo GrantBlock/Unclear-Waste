@@ -1,0 +1,9 @@
+{
+  "name": "netting-promo",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  "routes": [
+    { "pattern": "netting.dev", "custom_domain": true },
+    { "pattern": "www.netting.dev", "custom_domain": true }
+  ]
+}
